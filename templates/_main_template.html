@@ -1,0 +1,23 @@
+<html>
+<head>
+	<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
+	<link rel="stylesheet" type="text/css" href="style-legend.css"/>
+	<style>
+		h2{
+			color: aliceblue;
+		}
+	</style>
+</head>
+<body>	
+	<center><h2>Здравейте <?php echo $_SESSION['username']; ?></h2></center> 
+	<center><h2>История</h2></center>
+<table>
+	<tr>
+		<th align="center">резултат</th>
+		<th align="center">МАХ</th>
+		<th align="center">дата</th>
+	</tr>
+	<?php print $rezultat;?>
+</table>
+</body>
+</html>

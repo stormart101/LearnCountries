@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<link rel="stylesheet" type="text/css" href="style-index.css" media="screen">
+	<title>Learn Geography</title>
+</head>
+
+<body>
+
+ <div class="bord">
+	<input type="button" id="legend" value="Легенда" onmouseover="promqna()" onmouseout="izlizane()"  onclick = "otvarqilegend()">
+	<div class="search-bar">
+		<input type="text" id="searchInput" placeholder="Търсачка">
+		<input type="button" value="Търси" onclick="searchNumber()">
+		<input type="button" id="vaprosnik" value="въпросник" onclick="vaprosnik()" onmouseover="promqna2()" onmouseout="izlizane2()">
+	</div>
+</div>
+
+<div id="root" class = "dragme">
+<div class = "avstraliq" onclick = "playAud1()">1 </div>
+<audio id = "myAudio1">
+	<source src="tts/avstraliq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "avstriq" onclick = "playAud2()">2 </div>
+<audio id = "myAudio2">
+	<source src="tts/avstriq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "azerbaidjan" onclick = "playAud3()">3 </div>
+<audio id = "myAudio3">
+	<source src="tts/azerbaidjan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "albaniq" onclick = "playAud4()">4 </div>
+<audio id = "myAudio4">
+	<source src="tts/albaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "aljir" onclick = "playAud5()">5 </div>
+<audio id = "myAudio5">
+	<source src="tts/aljir.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "angola" onclick = "playAud6()">6 </div>
+<audio id = "myAudio6">
+	<source src="tts/angola.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "arjentina" onclick = "playAud7()">7 </div>
+<audio id = "myAudio7">
+	<source src="tts/arjentina.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "armeniq" onclick = "playAud8()">8 </div>
+<audio id = "myAudio8">
+	<source src="tts/armeniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "afganistan" onclick = "playAud9()">9 </div>
+<audio id = "myAudio9">
+	<source src="tts/afganistan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "bangladesh" onclick = "playAud10()">10 </div>
+<audio id = "myAudio10">
+	<source src="tts/bangladesh.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "belarus" onclick = "playAud11()">11 </div>
+<audio id = "myAudio11">
+	<source src="tts/belarus.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "belgiq" onclick = "playAud12()">12 </div>
+<audio id = "myAudio12">
+	<source src="tts/belgiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "benin" onclick = "playAud13()">13 </div>
+<audio id = "myAudio13">
+	<source src="tts/benin.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "boliviq" onclick = "playAud14()">14 </div>
+<audio id = "myAudio14">
+	<source src="tts/boliviq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "bosnaIhercegovina" onclick = "playAud15()">15 </div>
+<audio id = "myAudio15">
+	<source src="tts/bosna i hercegovina.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "botsvana" onclick = "playAud16()">16 </div>
+<audio id = "myAudio16">
+	<source src="tts/botsvana.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "braziliq" onclick = "playAud17()">17 </div>
+<audio id = "myAudio17">
+	<source src="tts/braziliq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "burkinaFaso" onclick = "playAud18()">18 </div>
+<audio id = "myAudio18">
+	<source src="tts/burkina faso.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "burundi" onclick = "playAud19()">19 </div>
+<audio id = "myAudio19">
+	<source src="tts/burundi.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "bulgariq" onclick = "playAud20()">20 </div>
+<audio id = "myAudio20">
+	<source src="tts/bulgariq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "velikobritaniq" onclick = "playAud21()">21 </div>
+<audio id = "myAudio21">
+	<source src="tts/velikobritaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "venecuela" onclick = "playAud22()">22 </div>
+<audio id = "myAudio22">
+	<source src="tts/venecuela.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "vietnam" onclick = "playAud23()">23 </div>
+<audio id = "myAudio23">
+	<source src="tts/vietnam.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gabon" onclick = "playAud24()">24 </div>
+<audio id = "myAudio24">
+	<source src="tts/gabon.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gana" onclick = "playAud25()">25 </div>
+<audio id = "myAudio25">
+	<source src="tts/gana.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gviana" onclick = "playAud26()">26 </div>
+<audio id = "myAudio26">
+	<source src="tts/gviana.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gvatemala" onclick = "playAud27()">27 </div>
+<audio id = "myAudio27">
+	<source src="tts/gvatemala.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gvineq" onclick = "playAud28()">28 </div>
+<audio id = "myAudio28">
+	<source src="tts/gvineq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "germaniq" onclick = "playAud29()">29 </div>
+<audio id = "myAudio29">
+	<source src="tts/germaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "grenlandiq" onclick = "playAud30()">30 </div>
+<audio id = "myAudio30">
+	<source src="tts/grenlandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "gruziq" onclick = "playAud31()">31 </div>
+<audio id = "myAudio31">
+	<source src="tts/gruziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "garciq" onclick = "playAud32()">32 </div>
+<audio id = "myAudio32">
+	<source src="tts/garciq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "daniq" onclick = "playAud33()">33 </div>
+<audio id = "myAudio33">
+	<source src="tts/daniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "djibuti" onclick = "playAud34()">34 </div>
+<audio id = "myAudio34">
+	<source src="tts/djibuti.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "dominikana" onclick = "playAud35()">35 </div>
+<audio id = "myAudio35">
+	<source src="tts/dominikana.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "egipet" onclick = "playAud36()">36 </div>
+<audio id = "myAudio36">
+	<source src="tts/egipet.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ekvador" onclick = "playAud37()">37 </div>
+<audio id = "myAudio37">
+	<source src="tts/ekvador.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ekvatorialnaGvineq" onclick = "playAud38()">38 </div>
+<audio id = "myAudio38">
+	<source src="tts/ekvatorialna gvineq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "eritreq" onclick = "playAud39()">39 </div>
+<audio id = "myAudio39">
+	<source src="tts/eritreq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "estoniq" onclick = "playAud40()">40 </div>
+<audio id = "myAudio40">
+	<source src="tts/estoniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "etiopiq" onclick = "playAud41()">41 </div>
+<audio id = "myAudio41">
+	<source src="tts/etiopiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "zair" onclick = "playAud42()">42 </div>
+<audio id = "myAudio42">
+	<source src="tts/zair.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "zambiq" onclick = "playAud43()">43 </div>
+<audio id = "myAudio43">
+	<source src="tts/zambiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "zapadnaSahara" onclick = "playAud44()">44 </div>
+<audio id = "myAudio44">
+	<source src="tts/zapadna sahara.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "zimbabve" onclick = "playAud45()">45 </div>
+<audio id = "myAudio45">
+	<source src="tts/zimbabve.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "zapadnaNovaGvineq" onclick = "playAud46()">46 </div>
+<audio id = "myAudio46">
+	<source src="tts/zapadna nova gvineq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "indiq" onclick = "playAud47()">47 </div>
+<audio id = "myAudio47">
+	<source src="tts/indiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "indoneziq" onclick = "playAud48()">48 </div>
+<audio id = "myAudio48">
+	<source src="tts/indoneziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "indoneziq1" onclick = "playAud48()">48 </div>
+<audio id = "myAudio48">
+	<source src="tts/indoneziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "indoneziq2" onclick = "playAud48()">48 </div>
+<audio id = "myAudio48">
+	<source src="tts/indoneziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "indoneziq3" onclick = "playAud48()">48 </div>
+<audio id = "myAudio48">
+	<source src="tts/indoneziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "irak" onclick = "playAud49()">49 </div>
+<audio id = "myAudio49">
+	<source src="tts/irak.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "iran" onclick = "playAud50()">50 </div>
+<audio id = "myAudio50">
+	<source src="tts/iran.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "irlandiq" onclick = "playAud51()">51 </div>
+<audio id = "myAudio51">
+	<source src="tts/irlandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "islandiq" onclick = "playAud52()">52 </div>
+<audio id = "myAudio52">
+	<source src="tts/islandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ispaniq" onclick = "playAud53()">53 </div>
+<audio id = "myAudio53">
+	<source src="tts/ispaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "italiq" onclick = "playAud54()">54 </div>
+<audio id = "myAudio54">
+	<source src="tts/italiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "iemen" onclick = "playAud55()">55 </div>
+<audio id = "myAudio55">
+	<source src="tts/iemen.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "iordaniq" onclick = "playAud56()">56 </div>
+<audio id = "myAudio56">
+	<source src="tts/iordaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kazahstan" onclick = "playAud57()">57 </div>
+<audio id = "myAudio57">
+	<source src="tts/kazahstan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kamerun" onclick = "playAud58()">58 </div>
+<audio id = "myAudio58">
+	<source src="tts/kamerun.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kanada" onclick = "playAud59()">59 </div>
+<audio id = "myAudio59">
+	<source src="tts/kanada.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "keniq" onclick = "playAud60()">60 </div>
+<audio id = "myAudio60">
+	<source src="tts/keniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kirgizstan" onclick = "playAud61()">61 </div>
+<audio id = "myAudio61">
+	<source src="tts/kirgizstan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kitai" onclick = "playAud62()">62 </div>
+<audio id = "myAudio62">
+	<source src="tts/kitai.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kolumbiq" onclick = "playAud63()">63 </div>
+<audio id = "myAudio63">
+	<source src="tts/kolumbiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kongo" onclick = "playAud64()">64 </div>
+<audio id = "myAudio64">
+	<source src="tts/kongo.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kosovo" onclick = "playAud65()">65 </div>
+<audio id = "myAudio65">
+	<source src="tts/kosovo.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kostaRika" onclick = "playAud66()">66 </div>
+<audio id = "myAudio66">
+	<source src="tts/kosta rika.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kotIvoar" onclick = "playAud67()">67 </div>
+<audio id = "myAudio67">
+	<source src="tts/kot ivoar.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kuba" onclick = "playAud68()">68 </div>
+<audio id = "myAudio68">
+	<source src="tts/kuba.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "kuveit" onclick = "playAud69()">69 </div>
+<audio id = "myAudio69">
+	<source src="tts/kuveit.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "laos" onclick = "playAud70()">70 </div>
+<audio id = "myAudio70">
+	<source src="tts/laos.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "latviq" onclick = "playAud71()">71 </div>
+<audio id = "myAudio71">
+	<source src="tts/latviq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "lesoto" onclick = "playAud72()">72 </div>
+<audio id = "myAudio72">
+	<source src="tts/lesoto.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "liberiq" onclick = "playAud73()">73 </div>
+<audio id = "myAudio73">
+	<source src="tts/liberiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "libiq" onclick = "playAud74()">74 </div>
+<audio id = "myAudio74">
+	<source src="tts/libiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "litva" onclick = "playAud75()">75 </div>
+<audio id = "myAudio75">
+	<source src="tts/litva.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "mavritaniq" onclick = "playAud76()">76 </div>
+<audio id = "myAudio76">
+	<source src="tts/mavritaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "madagaskar" onclick = "playAud77()">77 </div>
+<audio id = "myAudio77">
+	<source src="tts/madagaskar.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "makedoniq" onclick = "playAud78()">78 </div>
+<audio id = "myAudio78">
+	<source src="tts/makedoniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "malavi" onclick = "playAud79()">79 </div>
+<audio id = "myAudio79">
+	<source src="tts/malavi.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "malaiziq" onclick = "playAud80()">80 </div>
+<audio id = "myAudio80">
+	<source src="tts/malaiziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "malaiziq1" onclick = "playAud80()">80 </div>
+<audio id = "myAudio80">
+	<source src="tts/malaiziq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "mali" onclick = "playAud81()">81 </div>
+<audio id = "myAudio81">
+	<source src="tts/mali.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "maroko" onclick = "playAud82()">82 </div>
+<audio id = "myAudio82">
+	<source src="tts/maroko.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "meksiko" onclick = "playAud83()">83 </div>
+<audio id = "myAudio83">
+	<source src="tts/meksiko.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "mozambik" onclick = "playAud84()">84 </div>
+<audio id = "myAudio84">
+	<source src="tts/mozambik.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "moldova" onclick = "playAud85()">85 </div>
+<audio id = "myAudio85">
+	<source src="tts/moldova.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "mongoliq" onclick = "playAud86()">86 </div>
+<audio id = "myAudio86">
+	<source src="tts/mongoliq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "mianmar" onclick = "playAud87()">87 </div>
+<audio id = "myAudio87">
+	<source src="tts/mianmar.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "namibiq" onclick = "playAud88()">88 </div>
+<audio id = "myAudio88">
+	<source src="tts/namibiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "nepal" onclick = "playAud89()">89 </div>
+<audio id = "myAudio89">
+	<source src="tts/nepal.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "niderlandiq" onclick = "playAud90()">90 </div>
+<audio id = "myAudio90">
+	<source src="tts/niderlandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "niger" onclick = "playAud91()">91 </div>
+<audio id = "myAudio91">
+	<source src="tts/niger.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "nigeriq" onclick = "playAud92()">92 </div>
+<audio id = "myAudio92">
+	<source src="tts/nigeriq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "nikaragua" onclick = "playAud93()">93 </div>
+<audio id = "myAudio93">
+	<source src="tts/nikaragua.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "novaZelandiq" onclick = "playAud94()">94 </div>
+<audio id = "myAudio94">
+	<source src="tts/nova zelandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "novaZelandiq1" onclick = "playAud94()">94 </div>
+<audio id = "myAudio94">
+	<source src="tts/nova zelandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "norvegiq" onclick = "playAud95()">95 </div>
+<audio id = "myAudio95">
+	<source src="tts/norvegiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "obedineniArabskiEmirstva" onclick = "playAud96()">96 </div>
+<audio id = "myAudio96">
+	<source src="tts/obedineni arabski emirstva.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "oman" onclick = "playAud97()">97 </div>
+<audio id = "myAudio97">
+	<source src="tts/oman.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "pakistan" onclick = "playAud98()">98 </div>
+<audio id = "myAudio98">
+	<source src="tts/pakistan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "panama" onclick = "playAud99()">99 </div>
+<audio id = "myAudio99">
+	<source src="tts/panama.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "papua" onclick = "playAud100()">100 </div>
+<audio id = "myAudio100">
+	<source src="tts/papua.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "paragvai" onclick = "playAud101()">101 </div>
+<audio id = "myAudio101">
+	<source src="tts/paragvai.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "peru" onclick = "playAud102()">102 </div>
+<audio id = "myAudio102">
+	<source src="tts/peru.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "polsha" onclick = "playAud103()">103 </div>
+<audio id = "myAudio103">
+	<source src="tts/polsha.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "portugaliq" onclick = "playAud104()">104 </div>
+<audio id = "myAudio104">
+	<source src="tts/portugaliq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ruanda" onclick = "playAud105()">105 </div>
+<audio id = "myAudio105">
+	<source src="tts/ruanda.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "rumaniq" onclick = "playAud106()">106 </div>
+<audio id = "myAudio106">
+	<source src="tts/rumaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "rusiq" onclick = "playAud107()">107 </div>
+<audio id = "myAudio107">
+	<source src="tts/rusiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sauditskaArabiq" onclick = "playAud108()">108 </div>
+<audio id = "myAudio108">
+	<source src="tts/sauditska arabiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sasht" onclick = "playAud109()">109 </div>
+<audio id = "myAudio109">
+	<source src="tts/sasht.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sasht1" onclick = "playAud109()">109 </div>
+<audio id = "myAudio109">
+	<source src="tts/sasht.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "svazilend" onclick = "playAud110()">110 </div>
+<audio id = "myAudio110">
+	<source src="tts/svazilend.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "severnaKoreq" onclick = "playAud111()">111 </div>
+<audio id = "myAudio111">
+	<source src="tts/severna koreq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "senegal" onclick = "playAud112()">112 </div>
+<audio id = "myAudio112">
+	<source src="tts/senegal.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sieraLeone" onclick = "playAud113()">113 </div>
+<audio id = "myAudio113">
+	<source src="tts/siera leone.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "siriq" onclick = "playAud114()">114 </div>
+<audio id = "myAudio114">
+	<source src="tts/siriq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "slovakiq" onclick = "playAud115()">115 </div>
+<audio id = "myAudio115">
+	<source src="tts/slovakiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sloveniq" onclick = "playAud116()">116 </div>
+<audio id = "myAudio116">
+	<source src="tts/sloveniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "somaniq" onclick = "playAud117()">117 </div>
+<audio id = "myAudio117">
+	<source src="tts/somaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "sudan" onclick = "playAud118()">118 </div>
+<audio id = "myAudio118">
+	<source src="tts/sudan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "surinam" onclick = "playAud119()">119 </div>
+<audio id = "myAudio119">
+	<source src="tts/surinam.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "surbiq" onclick = "playAud120()">120 </div>
+<audio id = "myAudio120">
+	<source src="tts/surbiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "tadjikistan" onclick = "playAud121()">121 </div>
+<audio id = "myAudio121">
+	<source src="tts/tadjikistan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "tailand" onclick = "playAud122()">122 </div>
+<audio id = "myAudio122">
+	<source src="tts/tailand.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "tanzaniq" onclick = "playAud123()">123 </div>
+<audio id = "myAudio123">
+	<source src="tts/tanzaniq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "togo" onclick = "playAud124()">124 </div>
+<audio id = "myAudio124">
+	<source src="tts/togo.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "tunis" onclick = "playAud125()">125 </div>
+<audio id = "myAudio125">
+	<source src="tts/tunis.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "turkmenistan" onclick = "playAud126()">126  </div>
+<audio id = "myAudio126">
+	<source src="tts/turkmenistan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "turciq" onclick = "playAud127()">127  </div>
+<audio id = "myAudio127">
+	<source src="tts/turciq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "uganda" onclick = "playAud128()">128  </div>
+<audio id = "myAudio128">
+	<source src="tts/uganda.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "uzbekistan" onclick = "playAud129()">129  </div>
+<audio id = "myAudio129">
+	<source src="tts/uzbekistan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ukraina" onclick = "playAud130()">130  </div>
+<audio id = "myAudio130">
+	<source src="tts/ukraina.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ungariq" onclick = "playAud131()">131  </div>
+<audio id = "myAudio131">
+	<source src="tts/ungariq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "urugvai" onclick = "playAud132()">132  </div>
+<audio id = "myAudio132">
+	<source src="tts/urugvai.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "filipini" onclick = "playAud133()">133  </div>
+<audio id = "myAudio133">
+	<source src="tts/filipini.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "filipini1" onclick = "playAud133()">133  </div>
+<audio id = "myAudio133">
+	<source src="tts/filipini.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "finlandiq" onclick = "playAud134()">134  </div>
+<audio id = "myAudio134">
+	<source src="tts/finlandiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "franciq" onclick = "playAud135()">135  </div>
+<audio id = "myAudio135">
+	<source src="tts/franciq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "haiti" onclick = "playAud136()">136  </div>
+<audio id = "myAudio136">
+	<source src="tts/haiti.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "honduras" onclick = "playAud137()">137  </div>
+<audio id = "myAudio137">
+	<source src="tts/honduras.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "hurvatiq" onclick = "playAud138()">138  </div>
+<audio id = "myAudio138">
+	<source src="tts/hurvatiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "centralnoAfrikanskaRepublika" onclick = "playAud139()">139  </div>
+<audio id = "myAudio139">
+	<source src="tts/centralno afrikanska republika.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "chad" onclick = "playAud140()">140  </div>
+<audio id = "myAudio140">
+	<source src="tts/chad.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "chernaGora" onclick = "playAud141()">141  </div>
+<audio id = "myAudio141">
+	<source src="tts/cherna gora.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "chehiq" onclick = "playAud142()">142  </div>
+<audio id = "myAudio142">
+	<source src="tts/chehiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "chili" onclick = "playAud143()">143  </div>
+<audio id = "myAudio143">
+	<source src="tts/chili.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "shveicariq" onclick = "playAud144()">144  </div>
+<audio id = "myAudio144">
+	<source src="tts/shveicariq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "shveciq" onclick = "playAud145()">145  </div>
+<audio id = "myAudio145">
+	<source src="tts/shveciq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "shriLanka" onclick = "playAud146()">146  </div>
+<audio id = "myAudio146">
+	<source src="tts/shri lanka.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "ioar" onclick = "playAud147()">147  </div>
+<audio id = "myAudio147">
+	<source src="tts/ioar.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "iojnaKoreq" onclick = "playAud148()">148  </div>
+<audio id = "myAudio148">
+	<source src="tts/iojna koreq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "iojenSudan" onclick = "playAud149()">149  </div>
+<audio id = "myAudio149">
+	<source src="tts/iojen sudan.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<div class = "qponiq" onclick = "playAud150()">150  </div>
+<audio id = "myAudio150">
+	<source src="tts/qponiq.mp3" type="audio/mpeg">
+	Your browser does not support HTML5 video.
+</audio>
+
+<!--	<div class = "test">test</div>	-->
+
+ <img src="Blank_World_Map_2022.png" alt = "slow PC" class = "dragme">
+   
+</div> 
+<!--	krai na id root	-->
+
+<div id = "darkBackground"><span id="ID-MLG">няма такава държава!</span></div>
+
+<script src = "index.js" charset="utf-8">
+</script>
+
+</body>
+</html>
